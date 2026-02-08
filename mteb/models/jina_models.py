@@ -554,6 +554,7 @@ jina_embeddings_v4 = ModelMeta(
             "MultilabelClassification": "text-matching",
             "Summarization": "text-matching",
             "Clustering": "text-matching",
+            "Classification": "text-matching",
             "DocumentUnderstanding": "retrieval.query",
         },
     ),
